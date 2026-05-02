@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "title": "Groundstate Protocol — The trust layer for environmental RWAs",
+    "description": "Groundstate Protocol turns real-world conservation, carbon and biodiversity into verifiable digital assets — registered on-chain, measured by digital MRV, trusted by institutional buyers."
+  },
+  "nav": {
+    "protocol": "Protocol",
+    "registry": "Registry",
+    "assets": "Assets",
+    "verticals": "Verticals",
+    "manifesto": "Manifesto",
+    "contact": "Contact"
+  },
+  "hero": {
+    "pill": "Now in design phase · v4.0",
+    "h1_pre": "The ",
+    "h1_em": "trust layer",
+    "h1_mid": " for environmental ",
+    "h1_accent": "RWAs.",
+    "subtitle": "Groundstate Protocol turns real-world conservation, carbon and biodiversity into verifiable digital assets — registered on-chain, measured by digital MRV, trusted by institutional buyers.",
+    "cta_primary": "Explore the Protocol",
+    "cta_secondary": "View Asset Registry",
+    "pills": ["Registry", "MRV", "Assets", "Verticals"],
+    "quote_label": "Founding principle",
+    "quote": "The integrity of an environmental asset should be a cryptographic property — not an institutional promise.",
+    "scroll_label": "Scroll",
+    "anchor_asset": {
+      "label": "First anchor asset",
+      "area": "77,161 ha",
+      "name": "Orinoquía Conservation Area",
+      "type": "REDD+ Sur del Meta",
+      "status": "MRV Verified"
+    }
+  },
+  "problem": {
+    "eyebrow": "The problem we solve",
+    "h2_pre": "Trillions committed.",
+    "h2_em": "No infrastructure to verify.",
+    "lead": "CSRD, CORSIA, SEC climate disclosure rules and Article 6 of Paris are converging — creating massive institutional demand for verified, auditable environmental assets. The infrastructure doesn't exist yet.",
+    "stats": [
+      {
+        "value": "USD 50B+",
+        "label": "Net-zero at scale",
+        "desc": "Caesars, MGM, Sands, Wynn, Microsoft, BlackRock, the EU, IDB — every major institution has aggressive 2030 milestones and 2050 targets that demand verifiable environmental assets."
+      },
+      {
+        "value": "15–20%",
+        "label": "Credibility crisis",
+        "desc": "Verra–Brazil 2024 hit Boeing, Spotify, Nestlé. MSCI Carbon Markets estimates only 15–20% of issued credits will reach the ICVCM CCP standard. Buyers are afraid."
+      },
+      {
+        "value": "10–30T",
+        "label": "Verification gap",
+        "desc": "Centralized registries, opaque brokers. Financial RWA exploded with BlackRock and Franklin Templeton. Environmental RWA is the next chapter."
+      }
+    ]
+  },
+  "architecture": {
+    "eyebrow": "The Protocol",
+    "h2_pre": "Four native modules.",
+    "h2_em": "One trust layer.",
+    "lead": "Groundstate Protocol is a horizontal infrastructure layer — not a vertical product. Standards, contracts and services that any issuer and any buyer can use to emit, custody, transfer, retire and report environmental assets of high integrity.",
+    "modules": [
+      {
+        "id": "01 · Registry",
+        "title": "Public verifiable ledger",
+        "icon": "database",
+        "desc": "Each asset is a unique on-chain token with verifiable metadata. GPS coordinates, methodology, auditor signature, lifecycle state. Solves double-counting at the structural level.",
+        "badges": ["VERIFIED", "LOCKED"]
+      },
+      {
+        "id": "02 · MRV",
+        "title": "Digital measurement & verification",
+        "icon": "satellite",
+        "desc": "Satellite data (Planet, Sentinel, Maxar) plus IoT field oracles, community validation and accredited human verifiers. Each impact milestone triggers smart-contract release of payment tranches.",
+        "badges": ["MRV ACTIVE"]
+      },
+      {
+        "id": "03 · Assets",
+        "title": "Curated catalog of credits",
+        "icon": "shield-check",
+        "desc": "Carbon, biodiversity, conservation, protected hectares. Six-dimension due diligence. Only methodologies that are CCP-approved (Verra VM0048, ART/TREES, Gold Standard).",
+        "badges": ["CCP ALIGNED"]
+      },
+      {
+        "id": "04 · Verticals",
+        "title": "Industry-specific applications",
+        "icon": "layers",
+        "desc": "Specialized layers adapted to each sector's language, buying flows and reporting requirements. First vertical: Groundstate for Gaming.",
+        "badges": ["LIVE · GAMING"]
+      }
+    ]
+  },
+  "registry": {
+    "eyebrow": "Live registry · preview",
+    "h2_pre": "Every asset. ",
+    "h2_em": "Public. Auditable.",
+    "h2_post": " Forever.",
+    "lead": "A buyer no longer asks 'is this credit real?'. They open the Registry, copy the asset hash, verify the satellite imagery, the field oracle reports and the methodology — in seconds.",
+    "features": [
+      { "icon": "map-pin", "text": "GPS coordinates of every protected hectare" },
+      { "icon": "file-check", "text": "Methodology and verifier signature on-chain" },
+      { "icon": "lock", "text": "Once retired, never reusable" }
+    ],
+    "preview_title": "Asset Registry",
+    "assets": [
+      { "id": "GS-CCP-0001", "name": "Orinoquía Conservation Area", "meta": "REDD+ Sur del Meta · 77,161 ha", "status": "VERIFIED" },
+      { "id": "GS-CCP-0002", "name": "Llanos Vivos · Vichada", "meta": "Reforestation · 13,600 ha", "status": "VERIFIED" },
+      { "id": "GS-CCP-0003", "name": "Volcafe Agroforestry", "meta": "Carbon Removal · 2,250 ha", "status": "MRV ACTIVE" },
+      { "id": "GS-CCP-0004", "name": "Argos Restoration", "meta": "2.3M trees · 88 native species", "status": "VERIFIED" }
+    ],
+    "hash_label": "Hash",
+    "hash": "0x917a...9c2e",
+    "date": "Apr 2026"
+  },
+  "anchor": {
+    "eyebrow": "Anchor asset · Colombian Orinoquía",
+    "h2_pre": "From Las Vegas",
+    "h2_em": "to the Meta.",
+    "lead": "Colombia is the anchor — for demonstrable additionality, tangible social co-benefits, and an irreplicable narrative. The Orinoquía, where the Andes meet the llanos, hosts some of the most biodiverse ecosystems on Earth and the harpy eagle's last strongholds.",
+    "table_headers": ["Project", "Area", "Carbon Projected", "Social & Biodiversity Impact"],
+    "projects": [
+      { "name": "REDD+ Sur del Meta", "area": "77,161 ha", "carbon": "7.8M tCO₂e / 40 yr", "impact": "38 community boards · 985 members · Harpy Eagle Reserve · Cacao, citrus, coffee" },
+      { "name": "Llanos Vivos · Vichada", "area": "13,600 ha", "carbon": "2.4–6.0M tCO₂e", "impact": "Climate Impact Partners + Aviva · 110+ local jobs · Native reforestation" },
+      { "name": "Volcafe Agroforestry", "area": "2,250 ha", "carbon": "1,624+ CRUs issued", "impact": "171+ coffee farmers · Macarena-Sumapaz biological corridor" },
+      { "name": "Argos Restoration", "area": "1,150 ha", "carbon": "438,000 credits", "impact": "Terraformation alliance · 2.3M trees · 88 native species" },
+      { "name": "Herencia Colombia (HECO)", "area": "32M ha", "carbon": "Landscape-scale", "impact": "Government–GCF–WWF alliance · 522,000+ beneficiaries" }
+    ],
+    "closing": "Colombia is the anchor, not the ceiling.",
+    "closing_sub": "The protocol architecture is designed from day one to scale to Brazilian and Peruvian Amazon, Congo Basin, Indonesia, Central America, East Africa."
+  },
+  "gaming": {
+    "eyebrow": "First vertical · Groundstate for Gaming",
+    "h2_pre": "The Strip",
+    "h2_em": "as the spearhead.",
+    "lead": "The choice of first vertical isn't aesthetic — it's strategic. Las Vegas hospitality and gaming combines, in a single industry, every condition that accelerates protocol adoption: binding public commitments, significant ESG budgets, acute reputational sensitivity, and a young ESG-conscious crypto-fluent customer base.",
+    "operators_label": "Target operators · Tier 1",
+    "operators": [
+      { "id": "01", "name": "Caesars Entertainment", "program": "People Planet Play · Net-zero 2050", "metric": "−46.2% / 2030" },
+      { "id": "02", "name": "Las Vegas Sands", "program": "Top 1% S&P Global Sustainability Yearbook", "metric": "CI partner" },
+      { "id": "03", "name": "MGM Resorts", "program": "Focused on What Matters", "metric": "82,000h vol" },
+      { "id": "04", "name": "Wynn Resorts", "program": "Net-Zero 2050 · 29% renewable", "metric": "Forbes ESG" }
+    ],
+    "mechanisms_label": "Capture mechanisms",
+    "mechanisms": [
+      { "id": "M-01", "title": "Direct Corporate Allocation", "desc": "Operator routes a percentage of their annual ESG budget directly into the Asset pool through a smart contract. The simplest path. The default." },
+      { "id": "M-02", "title": "Loyalty Conversion", "desc": "Caesars Rewards, MGM Rewards. Customers convert accumulated points into micro-contributions to verified conservation. Increases retention. Satisfies the demand for socially-conscious consumption." },
+      { "id": "M-03", "title": "Green Tables · online", "desc": "For licensed online gaming operators, a microscopic fraction of the house edge on opt-in tables is automatically routed to the asset pool — without affecting player payout, without violating Regulation 5A." }
+    ]
+  },
+  "scale": {
+    "eyebrow": "Horizontal scale",
+    "h2_pre": "From one vertical",
+    "h2_em": "to a market protocol.",
+    "lead": "Each additional vertical brings demand volume to the Asset catalog. Each new project adds buyer optionality. Each Registry transaction reinforces historical traceability. These network effects are the difference between a boutique broker and a market protocol.",
+    "verticals": [
+      { "title": "Hospitality & Resorts", "buyers": "Marriott · Hilton · IHG · Accor", "desc": "Adjacent industry with identical structure: ESG budget, end customer, brand narrative.", "icon": "building" },
+      { "title": "Aviation", "buyers": "United · Delta · IAG · Lufthansa", "desc": "CORSIA-mandated offsets for international flights. Registry-backed, eligible credits required.", "icon": "plane" },
+      { "title": "Banking & Funds", "buyers": "BlackRock · Mirova · BTG Pactual", "desc": "Sustainable portfolio mandates and net-zero commitments. Natural thesis for RWA and impact funds.", "icon": "landmark" },
+      { "title": "Retail & Consumer", "buyers": "Unilever · Nestlé · P&G · Inditex", "desc": "Scope 3 commitments with complex supply chains. End-consumer pressure.", "icon": "shopping-bag" },
+      { "title": "Real Estate", "buyers": "REITs · Premium developers", "desc": "LEED, BREEAM certifications increasingly require operational and embodied carbon offsetting.", "icon": "building-2" },
+      { "title": "Agribusiness", "buyers": "Nestlé · Mondelez · Cargill", "desc": "Chains with direct ecological dependency. EU EUDR zero-deforestation commitments.", "icon": "wheat" },
+      { "title": "Technology", "buyers": "Microsoft · Google · Amazon · Meta", "desc": "Hyperscaler net-zero commitments with massive budgets for high-integrity credits.", "icon": "cpu" },
+      { "title": "Public & Multilateral", "buyers": "IDB · World Bank · GCF · subnational govts", "desc": "Paris Agreement Article 6 acquisitions. Jurisdictional REDD+ programs.", "icon": "globe" }
+    ]
+  },
+  "whynow": {
+    "eyebrow": "Why now",
+    "h2_pre": "A perfect alignment",
+    "h2_em": "of forcing functions.",
+    "lead": "The protocol could not have been built five years ago. Four converging conditions made the moment irreversible: the integrity standard exists, the regulatory rails are in place, the capital is moving, and the credibility crisis demands the solution.",
+    "cards": [
+      { "year": "2024", "title": "ICVCM Core Carbon Principles", "text": "The integrity standard for the voluntary carbon market is finally defined. We anchor the entire catalog to it." },
+      { "year": "2025", "title": "GENIUS Act", "text": "U.S. federal regulation of stablecoins enables clean digital settlement of asset transactions." },
+      { "year": "2026", "title": "CSDDD enforcement", "text": "EU Sustainability Due Diligence Directive demands granular value-chain reporting that conventional brokers can't deliver." },
+      { "year": "∞", "title": "RWA institutional wave", "text": "BlackRock, Franklin Templeton, JPMorgan launched financial RWAs. Environmental RWAs are the next chapter — and we're writing it." }
+    ]
+  },
+  "ask": {
+    "eyebrow": "What we ask",
+    "h2_pre": "Three things",
+    "h2_em": "more valuable than capital.",
+    "lead": "We're not asking for a check. At this moment of the project, three other things matter more — and we exchange them for participation in the protocol on preferential terms.",
+    "cards": [
+      { "id": "01", "title": "Access", "desc": "Introductions to one or two Strip operators with demonstrated ESG appetite (Sands and Caesars are natural candidates). The first operator isn't a client — they're a co-creator of the Gaming vertical use case." },
+      { "id": "02", "title": "Validation", "desc": "Public endorsement as advisor or ambassador of the protocol. Legitimizes the pitch in front of operators and reduces the perceived risk for the first corporate buyer." },
+      { "id": "03", "title": "Network", "desc": "Connections to early-stage investors with ESG, RWA or ReFi mandates (institutional crypto funds, climate funds, family offices) and to institutional environmental allies." }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Final call",
+    "h2_pre": "Verified nature. ",
+    "h2_em": "Institutional trust.",
+    "subtitle": "If you're an operator, a fund, an environmental ally or someone who can open a door — we want to talk. The first conversations shape everything that comes after.",
+    "cta_primary": "Schedule a conversation",
+    "cta_secondary": "Download proposal v4.0"
+  },
+  "footer": {
+    "tagline": "The trust layer for environmental RWAs",
+    "manifesto_excerpt": "Real-world conservation, carbon and biodiversity assets — verified through MRV, registered on-chain, built for institutional buyers.",
+    "col_protocol": { "title": "Protocol", "links": ["Registry", "MRV", "Assets", "Verticals", "Whitepaper"] },
+    "col_company": { "title": "Company", "links": ["About", "Manifesto", "Press", "Careers", "Contact"] },
+    "col_resources": { "title": "Resources", "links": ["Proposal v4.0", "One-pager", "Methodology", "FAQ", "Brand kit"] },
+    "copyright": "© 2026 Groundstate Protocol · All rights reserved",
+    "version": "v4.0 · APR 2026"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "title": "Groundstate Protocol — La capa de confianza para activos ambientales del mundo real",
+    "description": "Groundstate Protocol convierte conservación, carbono y biodiversidad reales en activos digitales verificables — registrados en cadena, medidos por MRV digital y confiables para compradores institucionales."
+  },
+  "nav": {
+    "protocol": "Protocolo",
+    "registry": "Registro",
+    "assets": "Activos",
+    "verticals": "Verticales",
+    "manifesto": "Manifiesto",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "pill": "En fase de diseño · v4.0",
+    "h1_pre": "La ",
+    "h1_em": "capa de confianza",
+    "h1_mid": " para activos ambientales del ",
+    "h1_accent": "mundo real.",
+    "subtitle": "Groundstate Protocol convierte conservación, carbono y biodiversidad reales en activos digitales verificables — registrados en cadena, medidos por MRV digital y confiables para compradores institucionales.",
+    "cta_primary": "Explorar el Protocolo",
+    "cta_secondary": "Ver Registro de Activos",
+    "pills": ["Registro", "MRV", "Activos", "Verticales"],
+    "quote_label": "Principio fundacional",
+    "quote": "La integridad de un activo ambiental debería ser una propiedad criptográfica — no una promesa institucional.",
+    "scroll_label": "Bajar",
+    "anchor_asset": {
+      "label": "Primer activo ancla",
+      "area": "77.161 ha",
+      "name": "Área de Conservación Orinoquía",
+      "type": "REDD+ Sur del Meta",
+      "status": "MRV Verificado"
+    }
+  },
+  "problem": {
+    "eyebrow": "El problema que resolvemos",
+    "h2_pre": "Billones comprometidos.",
+    "h2_em": "Sin infraestructura para verificar.",
+    "lead": "CSRD, CORSIA, las nuevas reglas de divulgación climática de la SEC y el Artículo 6 de París están convergiendo, creando una demanda institucional masiva por activos ambientales verificados y auditables. La infraestructura todavía no existe.",
+    "stats": [
+      {
+        "value": "USD 50B+",
+        "label": "Net-zero a escala",
+        "desc": "Caesars, MGM, Sands, Wynn, Microsoft, BlackRock, la UE, el BID — cada institución mayor tiene metas agresivas para 2030 y compromisos al 2050 que exigen activos ambientales verificables."
+      },
+      {
+        "value": "15–20%",
+        "label": "Crisis de credibilidad",
+        "desc": "Verra–Brasil 2024 salpicó a Boeing, Spotify, Nestlé. MSCI estima que solo 15–20% de los créditos emitidos alcanzarán el sello CCP del ICVCM. Los compradores tienen miedo."
+      },
+      {
+        "value": "10–30T",
+        "label": "Brecha de verificación",
+        "desc": "Registros centralizados, brokers opacos. La tokenización RWA financiera explotó con BlackRock y Franklin Templeton — los RWA ambientales son el siguiente capítulo."
+      }
+    ]
+  },
+  "architecture": {
+    "eyebrow": "El Protocolo",
+    "h2_pre": "Cuatro módulos nativos.",
+    "h2_em": "Una capa de confianza.",
+    "lead": "Groundstate Protocol es una capa horizontal de infraestructura — no un producto vertical. El conjunto de estándares, contratos y servicios que cualquier emisor y cualquier comprador puede usar para emitir, custodiar, transferir, retirar y reportar activos ambientales de alta integridad.",
+    "modules": [
+      {
+        "id": "01 · Registro",
+        "title": "Libro mayor verificable",
+        "icon": "database",
+        "desc": "Cada activo es un token único en cadena con metadatos verificables. Coordenadas GPS, metodología, firma del auditor, estado del ciclo de vida. Resuelve estructuralmente el doble conteo.",
+        "badges": ["VERIFICADO", "BLOQUEADO"]
+      },
+      {
+        "id": "02 · MRV",
+        "title": "Medición y verificación digital",
+        "icon": "satellite",
+        "desc": "Datos satelitales (Planet, Sentinel, Maxar) más oráculos IoT de campo, validación comunitaria y verificadores humanos acreditados. Cada hito de impacto desencadena la liberación del siguiente tramo de pago.",
+        "badges": ["MRV ACTIVO"]
+      },
+      {
+        "id": "03 · Activos",
+        "title": "Catálogo curado de créditos",
+        "icon": "shield-check",
+        "desc": "Carbono, biodiversidad, conservación, hectáreas protegidas. Due diligence en seis dimensiones. Solo metodologías CCP-Approved (Verra VM0048, ART/TREES, Gold Standard).",
+        "badges": ["CCP ALINEADO"]
+      },
+      {
+        "id": "04 · Verticales",
+        "title": "Aplicaciones por industria",
+        "icon": "layers",
+        "desc": "Capas especializadas adaptadas al lenguaje, flujos de compra y requerimientos de reporte de cada sector. Primer vertical: Groundstate for Gaming.",
+        "badges": ["EN VIVO · GAMING"]
+      }
+    ]
+  },
+  "registry": {
+    "eyebrow": "Registro en vivo · vista previa",
+    "h2_pre": "Cada activo. ",
+    "h2_em": "Público. Auditable.",
+    "h2_post": " Para siempre.",
+    "lead": "Un comprador ya no pregunta '¿este crédito es real?'. Abre el Registry, copia el hash del activo, verifica las imágenes satelitales, los reportes del oráculo de campo y la metodología — en segundos.",
+    "features": [
+      { "icon": "map-pin", "text": "Coordenadas GPS de cada hectárea protegida" },
+      { "icon": "file-check", "text": "Metodología y firma del verificador en cadena" },
+      { "icon": "lock", "text": "Una vez retirado, no reutilizable" }
+    ],
+    "preview_title": "Registro de Activos",
+    "assets": [
+      { "id": "GS-CCP-0001", "name": "Área de Conservación Orinoquía", "meta": "REDD+ Sur del Meta · 77.161 ha", "status": "VERIFICADO" },
+      { "id": "GS-CCP-0002", "name": "Llanos Vivos · Vichada", "meta": "Reforestación · 13.600 ha", "status": "VERIFICADO" },
+      { "id": "GS-CCP-0003", "name": "Volcafe Agroforestal", "meta": "Remoción de carbono · 2.250 ha", "status": "MRV ACTIVO" },
+      { "id": "GS-CCP-0004", "name": "Restauración Argos", "meta": "2,3M árboles · 88 especies nativas", "status": "VERIFICADO" }
+    ],
+    "hash_label": "Hash",
+    "hash": "0x917a...9c2e",
+    "date": "Abr 2026"
+  },
+  "anchor": {
+    "eyebrow": "Activo ancla · Orinoquía Colombiana",
+    "h2_pre": "De Las Vegas",
+    "h2_em": "al Meta.",
+    "lead": "Colombia es el ancla — por adicionalidad demostrable, co-beneficios sociales tangibles y una narrativa irrepetible. La Orinoquía, donde los Andes se encuentran con los llanos, alberga algunos de los ecosistemas más biodiversos del planeta y los últimos refugios del águila harpía.",
+    "table_headers": ["Proyecto", "Extensión", "Carbono Proyectado", "Impacto Social y Biodiversidad"],
+    "projects": [
+      { "name": "REDD+ Sur del Meta", "area": "77.161 ha", "carbon": "7,8M tCO₂e / 40 años", "impact": "38 juntas comunales · 985 miembros · Reserva del Águila Harpía · Cacao, cítricos, café" },
+      { "name": "Llanos Vivos · Vichada", "area": "13.600 ha", "carbon": "2,4–6,0M tCO₂e", "impact": "Climate Impact Partners + Aviva · 110+ empleos locales · Reforestación con especies nativas" },
+      { "name": "Volcafe Agroforestal", "area": "2.250 ha", "carbon": "1.624+ CRUs emitidos", "impact": "171+ caficultores · Corredor biológico Macarena-Sumapaz" },
+      { "name": "Restauración Argos", "area": "1.150 ha", "carbon": "438.000 créditos", "impact": "Alianza con Terraformation · 2,3M árboles · 88 especies nativas" },
+      { "name": "Herencia Colombia (HECO)", "area": "32M ha", "carbon": "Escala de paisaje", "impact": "Alianza Gobierno–GCF–WWF · 522.000+ beneficiarios" }
+    ],
+    "closing": "Colombia es el ancla, no el techo.",
+    "closing_sub": "La arquitectura del protocolo está diseñada desde el día uno para escalar a la Amazonía brasileña y peruana, la cuenca del Congo, Indonesia, Centroamérica y África Oriental."
+  },
+  "gaming": {
+    "eyebrow": "Primer vertical · Groundstate for Gaming",
+    "h2_pre": "El Strip",
+    "h2_em": "como punta de lanza.",
+    "lead": "La elección del primer vertical no es estética, es estratégica. La industria de hospitality y gaming en Las Vegas combina, en un solo sector, todas las condiciones que aceleran la adopción: compromisos públicos vinculantes, presupuestos ESG significativos, sensibilidad reputacional aguda y un cliente joven cripto-fluido y ESG-consciente.",
+    "operators_label": "Operadores objetivo · Tier 1",
+    "operators": [
+      { "id": "01", "name": "Caesars Entertainment", "program": "People Planet Play · Net-zero 2050", "metric": "−46.2% / 2030" },
+      { "id": "02", "name": "Las Vegas Sands", "program": "Top 1% S&P Global Sustainability Yearbook", "metric": "Aliado CI" },
+      { "id": "03", "name": "MGM Resorts", "program": "Focused on What Matters", "metric": "82.000h vol" },
+      { "id": "04", "name": "Wynn Resorts", "program": "Net-Zero 2050 · 29% renovable", "metric": "Forbes ESG" }
+    ],
+    "mechanisms_label": "Mecanismos de captura",
+    "mechanisms": [
+      { "id": "M-01", "title": "Asignación corporativa directa", "desc": "El operador canaliza un porcentaje del presupuesto ESG anual al pool de Activos vía smart contract. La vía principal y más sencilla. La opción por defecto." },
+      { "id": "M-02", "title": "Conversión de Loyalty", "desc": "Caesars Rewards, MGM Rewards. Los clientes convierten puntos acumulados en micro-aportes a conservación verificada. Aumenta retención. Satisface la demanda de consumo socialmente consciente." },
+      { "id": "M-03", "title": "Mesas Verdes · online", "desc": "Para operadores con licencia online, una fracción microscópica de la house edge en mesas opt-in se enruta automáticamente al pool de activos — sin afectar el payout del jugador, sin violar la Regulación 5A." }
+    ]
+  },
+  "scale": {
+    "eyebrow": "Escala horizontal",
+    "h2_pre": "De un vertical",
+    "h2_em": "a un protocolo de mercado.",
+    "lead": "Cada vertical adicional aporta volumen de demanda al catálogo de Activos. Cada proyecto nuevo aumenta la diversidad de opciones para compradores. Cada transacción en el Registry refuerza el valor de la trazabilidad histórica. Estos efectos de red son la diferencia entre un broker boutique y un protocolo de mercado.",
+    "verticals": [
+      { "title": "Hospitality y Resorts", "buyers": "Marriott · Hilton · IHG · Accor", "desc": "Industria adyacente con la misma estructura: presupuesto ESG, cliente final, narrativa de marca.", "icon": "building" },
+      { "title": "Aviación", "buyers": "United · Delta · IAG · Lufthansa", "desc": "Cumplimiento CORSIA obligatorio para vuelos internacionales. Créditos elegibles, respaldados por registro.", "icon": "plane" },
+      { "title": "Banca y Fondos", "buyers": "BlackRock · Mirova · BTG Pactual", "desc": "Mandatos de portafolio sostenible y compromisos net-zero. Tesis natural para fondos RWA y de impacto.", "icon": "landmark" },
+      { "title": "Retail y Consumo", "buyers": "Unilever · Nestlé · P&G · Inditex", "desc": "Compromisos Scope 3 con cadenas de suministro complejas. Presión del consumidor final.", "icon": "shopping-bag" },
+      { "title": "Real Estate", "buyers": "REITs · Desarrolladores premium", "desc": "Las certificaciones LEED y BREEAM exigen cada vez más offsetting de carbono operacional y embebido.", "icon": "building-2" },
+      { "title": "Agroindustria", "buyers": "Nestlé · Mondelez · Cargill", "desc": "Cadenas con dependencia ecológica directa. Compromisos cero deforestación de la EUDR europea.", "icon": "wheat" },
+      { "title": "Tecnología", "buyers": "Microsoft · Google · Amazon · Meta", "desc": "Compromisos net-zero de hyperscalers con presupuestos masivos para créditos de alta integridad.", "icon": "cpu" },
+      { "title": "Sector público y multilateral", "buyers": "BID · Banco Mundial · GCF · subnacionales", "desc": "Adquisiciones bajo Artículo 6 del Acuerdo de París. Programas jurisdiccionales REDD+.", "icon": "globe" }
+    ]
+  },
+  "whynow": {
+    "eyebrow": "Por qué ahora",
+    "h2_pre": "Una alineación perfecta",
+    "h2_em": "de fuerzas convergentes.",
+    "lead": "El protocolo no podía haberse construido hace cinco años. Cuatro condiciones convergentes vuelven el momento irreversible: el estándar de integridad existe, las vías regulatorias están en su lugar, el capital se mueve, y la crisis de credibilidad exige la solución.",
+    "cards": [
+      { "year": "2024", "title": "Core Carbon Principles del ICVCM", "text": "El estándar de integridad para el mercado voluntario de carbono finalmente está definido. Anclamos todo el catálogo a él." },
+      { "year": "2025", "title": "GENIUS Act", "text": "La regulación federal de stablecoins en EE.UU. permite la liquidación digital limpia de transacciones de activos." },
+      { "year": "2026", "title": "Aplicación CSDDD", "text": "La Directiva CSDDD europea exige reporte granular de cadena de valor que los brokers convencionales no pueden entregar." },
+      { "year": "∞", "title": "Ola RWA institucional", "text": "BlackRock, Franklin Templeton, JPMorgan lanzaron RWAs financieros. Los RWAs ambientales son el siguiente capítulo — y lo estamos escribiendo." }
+    ]
+  },
+  "ask": {
+    "eyebrow": "Lo que pedimos",
+    "h2_pre": "Tres cosas",
+    "h2_em": "más valiosas que el capital.",
+    "lead": "No pedimos un cheque. En este momento del proyecto, tres cosas valen más — y las intercambiamos por participación en el protocolo en condiciones preferenciales.",
+    "cards": [
+      { "id": "01", "title": "Acceso", "desc": "Presentación a uno o dos operadores del Strip con apetito ESG demostrado (Sands y Caesars son candidatos naturales). El primer operador no es cliente, es co-creador del caso de uso del vertical Gaming." },
+      { "id": "02", "title": "Validación", "desc": "Respaldo público como advisor o embajador del protocolo. Legitima el pitch ante operadores y reduce el riesgo percibido por el primer comprador corporativo." },
+      { "id": "03", "title": "Red", "desc": "Conexiones a inversionistas tempranos con tesis ESG, RWA o ReFi (fondos cripto institucionales, fondos climáticos, family offices) y a aliados ambientales institucionales." }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Llamada final",
+    "h2_pre": "Naturaleza verificada. ",
+    "h2_em": "Confianza institucional.",
+    "subtitle": "Si eres un operador, un fondo, un aliado ambiental o alguien que puede abrir una puerta — queremos conversar. Las primeras conversaciones definen todo lo que viene después.",
+    "cta_primary": "Agendar una conversación",
+    "cta_secondary": "Descargar propuesta v4.0"
+  },
+  "footer": {
+    "tagline": "La capa de confianza para activos ambientales del mundo real",
+    "manifesto_excerpt": "Conservación, carbono y biodiversidad reales — verificados por MRV, registrados en cadena, construidos para compradores institucionales.",
+    "col_protocol": { "title": "Protocolo", "links": ["Registro", "MRV", "Activos", "Verticales", "Whitepaper"] },
+    "col_company": { "title": "Compañía", "links": ["Nosotros", "Manifiesto", "Prensa", "Carreras", "Contacto"] },
+    "col_resources": { "title": "Recursos", "links": ["Propuesta v4.0", "One-pager", "Metodología", "Preguntas", "Brand kit"] },
+    "copyright": "© 2026 Groundstate Protocol · Todos los derechos reservados",
+    "version": "v4.0 · ABR 2026"
+  }
+}
