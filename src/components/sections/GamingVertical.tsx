@@ -16,7 +16,7 @@ export default function GamingVertical() {
 
   return (
     <section
-      className="relative py-24 lg:py-36 overflow-hidden bg-[var(--ground-black-deep)]"
+      className="relative py-32 lg:py-52 overflow-hidden bg-[var(--ground-black-deep)]"
       id="verticals"
     >
       {/* Vegas night image background */}
@@ -35,7 +35,7 @@ export default function GamingVertical() {
 
       <div className="relative max-w-[1280px] mx-auto px-5 lg:px-10">
         {/* Header */}
-        <div className="grid lg:grid-cols-12 gap-10 mb-14 lg:mb-20">
+        <div className="grid lg:grid-cols-12 gap-10 mb-20 lg:mb-28">
           <div className="lg:col-span-7">
             <motion.span
               className="block mb-7 text-[0.6875rem] font-medium tracking-[0.22em] uppercase text-[var(--accent)] inline-flex items-center gap-2.5"

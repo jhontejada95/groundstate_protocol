@@ -29,11 +29,11 @@ export default function HorizontalScale() {
   }[];
 
   return (
-    <section className="relative py-24 lg:py-36 bg-[var(--bg-primary)] overflow-hidden grain">
+    <section className="relative py-32 lg:py-52 bg-[var(--bg-primary)] overflow-hidden grain">
       <div className="topo-lines-bg" />
       <div className="relative max-w-[1280px] mx-auto px-5 lg:px-10">
         {/* Header */}
-        <div className="grid lg:grid-cols-12 gap-10 mb-14 lg:mb-20">
+        <div className="grid lg:grid-cols-12 gap-10 mb-20 lg:mb-28">
           <div className="lg:col-span-7">
             <motion.span
               className="eyebrow-accent block mb-7"
@@ -61,7 +61,7 @@ export default function HorizontalScale() {
           </motion.div>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
           {verticals.map((v, i) => {
             const Icon = iconMap[v.icon] || Globe;
             return (

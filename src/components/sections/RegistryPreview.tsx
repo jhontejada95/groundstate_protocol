@@ -23,7 +23,7 @@ export default function RegistryPreview() {
   const assets = t.raw("assets") as { id: string; name: string; meta: string; status: string }[];
 
   return (
-    <section className="relative py-24 lg:py-36 bg-[var(--bg-primary)] overflow-hidden" id="registry">
+    <section className="relative py-32 lg:py-52 bg-[var(--bg-primary)] overflow-hidden" id="registry">
       <div className="topo-lines-bg" />
       <div className="relative max-w-[1280px] mx-auto px-5 lg:px-10">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">

@@ -51,9 +51,9 @@ export default function AnchorAsset() {
         </motion.div>
       </div>
 
-      <div className="relative -mt-24 lg:-mt-36 max-w-[1280px] mx-auto px-5 lg:px-10 pb-24 lg:pb-36">
+      <div className="relative -mt-24 lg:-mt-36 max-w-[1280px] mx-auto px-5 lg:px-10 pb-32 lg:pb-52">
         {/* Header card on top */}
-        <div className="grid lg:grid-cols-12 gap-10 mb-14">
+        <div className="grid lg:grid-cols-12 gap-10 mb-20">
           <div className="lg:col-span-7">
             <motion.span
               className="eyebrow-accent block mb-7"

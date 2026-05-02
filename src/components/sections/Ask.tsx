@@ -16,11 +16,11 @@ export default function Ask() {
   const cards = t.raw("cards") as { id: string; title: string; desc: string }[];
 
   return (
-    <section className="relative py-24 lg:py-36 bg-[var(--bg-primary)] overflow-hidden grain" id="manifesto">
+    <section className="relative py-32 lg:py-52 bg-[var(--bg-primary)] overflow-hidden grain" id="manifesto">
       <div className="topo-lines-bg" />
       <div className="relative max-w-[1280px] mx-auto px-5 lg:px-10">
         {/* Header */}
-        <div className="grid lg:grid-cols-12 gap-10 mb-14 lg:mb-20">
+        <div className="grid lg:grid-cols-12 gap-10 mb-20 lg:mb-28">
           <div className="lg:col-span-7">
             <motion.span
               className="eyebrow-accent block mb-7"
@@ -48,7 +48,7 @@ export default function Ask() {
           </motion.div>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-3">
+        <div className="grid md:grid-cols-3 gap-5 lg:gap-6">
           {cards.map((card, i) => {
             const Icon = askIcons[i];
             return (

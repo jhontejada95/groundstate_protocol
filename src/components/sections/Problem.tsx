@@ -17,13 +17,13 @@ export default function Problem() {
 
   return (
     <section
-      className="relative py-24 lg:py-36 bg-[var(--bg-primary)] grain"
+      className="relative py-32 lg:py-52 bg-[var(--bg-primary)] grain"
       id="problem"
     >
       <div className="topo-lines-bg" />
       <div className="relative max-w-[1280px] mx-auto px-5 lg:px-10">
         {/* Header */}
-        <div className="grid lg:grid-cols-12 gap-10 mb-16 lg:mb-24">
+        <div className="grid lg:grid-cols-12 gap-10 mb-20 lg:mb-32">
           <div className="lg:col-span-5">
             <motion.span
               className="eyebrow-accent block mb-7"
@@ -61,7 +61,7 @@ export default function Problem() {
         </div>
 
         {/* Stat tiles */}
-        <div className="grid md:grid-cols-3 gap-3">
+        <div className="grid md:grid-cols-3 gap-5 lg:gap-6">
           {stats.map((stat, i) => {
             const Icon = tileIcons[i];
             return (

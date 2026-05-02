@@ -14,7 +14,7 @@ export default function FinalCTA() {
 
   return (
     <section
-      className="relative py-24 lg:py-36 bg-[var(--bg-secondary)] overflow-hidden"
+      className="relative py-32 lg:py-52 bg-[var(--bg-secondary)] overflow-hidden"
       id="contact"
     >
       <div className="relative max-w-[1280px] mx-auto px-5 lg:px-10">

@@ -37,7 +37,7 @@ export default function Architecture() {
 
   return (
     <section
-      className="relative py-24 lg:py-36 bg-[var(--bg-secondary)] overflow-hidden"
+      className="relative py-32 lg:py-52 bg-[var(--bg-secondary)] overflow-hidden"
       id="protocol"
     >
       {/* Subtle grid backdrop */}
@@ -52,7 +52,7 @@ export default function Architecture() {
 
       <div className="relative max-w-[1280px] mx-auto px-5 lg:px-10">
         {/* Header */}
-        <div className="grid lg:grid-cols-12 gap-10 mb-14 lg:mb-20">
+        <div className="grid lg:grid-cols-12 gap-10 mb-20 lg:mb-28">
           <div className="lg:col-span-6">
             <motion.span
               className="eyebrow-accent block mb-7"
@@ -81,7 +81,7 @@ export default function Architecture() {
         </div>
 
         {/* Modules */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-3">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
           {modules.map((mod, i) => {
             const Icon = iconMap[mod.icon] || Database;
             return (

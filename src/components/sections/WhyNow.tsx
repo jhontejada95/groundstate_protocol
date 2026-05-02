@@ -14,7 +14,7 @@ export default function WhyNow() {
 
   return (
     <section
-      className="relative py-24 lg:py-36 bg-[var(--bg-secondary)] overflow-hidden"
+      className="relative py-32 lg:py-52 bg-[var(--bg-secondary)] overflow-hidden"
     >
       {/* Subtle grid */}
       <div
@@ -28,7 +28,7 @@ export default function WhyNow() {
 
       <div className="relative max-w-[1280px] mx-auto px-5 lg:px-10">
         {/* Header */}
-        <div className="grid lg:grid-cols-12 gap-10 mb-14 lg:mb-20">
+        <div className="grid lg:grid-cols-12 gap-10 mb-20 lg:mb-28">
           <div className="lg:col-span-7">
             <motion.span
               className="eyebrow-accent block mb-7"
@@ -57,7 +57,7 @@ export default function WhyNow() {
         </div>
 
         {/* Timeline cards */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-3 relative">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6 relative">
           {/* Connecting line on lg+ */}
           <div className="hidden lg:block absolute top-[42px] left-0 right-0 h-px bg-gradient-to-r from-transparent via-[var(--border-default)] to-transparent" />
 
