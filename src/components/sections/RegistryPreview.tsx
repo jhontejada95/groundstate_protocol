@@ -30,7 +30,7 @@ export default function RegistryPreview() {
           {/* Left — copy */}
           <div className="lg:col-span-5">
             <motion.span
-              className="eyebrow-accent block mb-7"
+              className="eyebrow-accent block mb-10"
               variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }}
             >
               {t("eyebrow")}
@@ -43,7 +43,7 @@ export default function RegistryPreview() {
               {t("h2_pre")}<em>{t("h2_em")}</em>{t("h2_post")}
             </motion.h2>
             <motion.p
-              className="text-[var(--text-secondary)] text-lg leading-[1.55] mb-10 font-light max-w-[460px]"
+              className="text-[var(--text-secondary)] text-xl leading-[1.75] mb-12 font-light max-w-[460px]"
               variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }}
               transition={{ delay: 0.2 }}
             >
@@ -63,10 +63,10 @@ export default function RegistryPreview() {
                     viewport={{ once: true, margin: "-40px" }}
                     transition={{ delay: 0.3 + i * 0.1 }}
                   >
-                    <div className="w-8 h-8 rounded-lg bg-[var(--accent-glow)] flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-9 h-9 rounded-lg bg-[var(--accent-glow)] flex items-center justify-center shrink-0 mt-0.5">
                       <Icon size={14} strokeWidth={1.8} className="text-[var(--accent)]" />
                     </div>
-                    <span className="text-[0.95rem] text-[var(--text-secondary)] leading-[1.55] pt-1">{f.text}</span>
+                    <span className="text-[1rem] text-[var(--text-secondary)] leading-[1.65] pt-1">{f.text}</span>
                   </motion.div>
                 );
               })}

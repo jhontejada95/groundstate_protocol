@@ -56,7 +56,7 @@ export default function AnchorAsset() {
         <div className="grid lg:grid-cols-12 gap-10 mb-20">
           <div className="lg:col-span-7">
             <motion.span
-              className="eyebrow-accent block mb-7"
+              className="eyebrow-accent block mb-10"
               variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }}
             >
               {t("eyebrow")}
@@ -75,7 +75,7 @@ export default function AnchorAsset() {
             variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }}
             transition={{ delay: 0.2 }}
           >
-            <p className="text-[var(--text-secondary)] text-lg leading-[1.55] font-light">
+            <p className="text-[var(--text-secondary)] text-xl leading-[1.75] font-light">
               {t("lead")}
             </p>
           </motion.div>

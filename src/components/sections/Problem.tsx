@@ -26,7 +26,7 @@ export default function Problem() {
         <div className="grid lg:grid-cols-12 gap-10 mb-20 lg:mb-32">
           <div className="lg:col-span-5">
             <motion.span
-              className="eyebrow-accent block mb-7"
+              className="eyebrow-accent block mb-10"
               variants={fadeUp}
               initial="hidden"
               whileInView="visible"
@@ -54,7 +54,7 @@ export default function Problem() {
             viewport={{ once: true, margin: "-80px" }}
             transition={{ delay: 0.2 }}
           >
-            <p className="text-[var(--text-secondary)] text-lg leading-[1.55] font-light">
+            <p className="text-[var(--text-secondary)] text-xl leading-[1.75] font-light">
               {t("lead")}
             </p>
           </motion.div>
@@ -67,7 +67,7 @@ export default function Problem() {
             return (
               <motion.div
                 key={i}
-                className="group relative p-8 lg:p-10 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-subtle)] hover:border-[var(--border-default)] transition-all duration-500 hover:-translate-y-1 overflow-hidden"
+                className="group relative p-10 lg:p-12 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-subtle)] hover:border-[var(--border-default)] transition-all duration-500 hover:-translate-y-1 overflow-hidden"
                 variants={fadeUp}
                 initial="hidden"
                 whileInView="visible"
@@ -78,7 +78,7 @@ export default function Problem() {
                 <div className="absolute top-0 right-0 w-24 h-24 bg-[var(--accent-glow)] blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
 
                 <div className="relative">
-                  <div className="flex items-start justify-between mb-7">
+                  <div className="flex items-start justify-between mb-9">
                     <span
                       className="text-[0.6rem] font-medium tracking-[0.22em] uppercase text-[var(--text-muted)]"
                       style={{ fontFamily: "var(--font-ibm-plex-mono), monospace" }}
@@ -89,7 +89,7 @@ export default function Problem() {
                   </div>
 
                   <div
-                    className="text-[clamp(2.5rem,4.5vw,3.6rem)] font-medium leading-[1] tracking-[-0.04em] text-[var(--text-primary)] mb-7 tabular-nums"
+                    className="text-[clamp(2.5rem,4.5vw,3.6rem)] font-medium leading-[1] tracking-[-0.04em] text-[var(--text-primary)] mb-9 tabular-nums"
                     style={{ fontFamily: "var(--font-space-grotesk), sans-serif" }}
                   >
                     {stat.value}

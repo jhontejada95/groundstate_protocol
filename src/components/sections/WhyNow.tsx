@@ -31,7 +31,7 @@ export default function WhyNow() {
         <div className="grid lg:grid-cols-12 gap-10 mb-20 lg:mb-28">
           <div className="lg:col-span-7">
             <motion.span
-              className="eyebrow-accent block mb-7"
+              className="eyebrow-accent block mb-10"
               variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }}
             >
               {t("eyebrow")}
@@ -50,7 +50,7 @@ export default function WhyNow() {
             variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }}
             transition={{ delay: 0.2 }}
           >
-            <p className="text-[var(--text-secondary)] text-lg leading-[1.55] font-light">
+            <p className="text-[var(--text-secondary)] text-xl leading-[1.75] font-light">
               {t("lead")}
             </p>
           </motion.div>
@@ -64,7 +64,7 @@ export default function WhyNow() {
           {cards.map((card, i) => (
             <motion.div
               key={card.year}
-              className="relative p-7 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-subtle)] hover:border-[var(--border-default)] transition-all duration-400 hover:-translate-y-1"
+              className="relative p-8 lg:p-9 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-subtle)] hover:border-[var(--border-default)] transition-all duration-400 hover:-translate-y-1"
               variants={fadeUp}
               initial="hidden"
               whileInView="visible"
@@ -75,7 +75,7 @@ export default function WhyNow() {
               <div className="hidden lg:block absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-[var(--accent)] ring-4 ring-[var(--bg-secondary)]" />
 
               <div
-                className="text-[clamp(2rem,3.5vw,2.8rem)] font-medium leading-[1] tracking-[-0.04em] text-[var(--accent)] mb-5 tabular-nums"
+                className="text-[clamp(2rem,3.5vw,2.8rem)] font-medium leading-[1] tracking-[-0.04em] text-[var(--accent)] mb-7 tabular-nums"
                 style={{ fontFamily: "var(--font-space-grotesk), sans-serif" }}
               >
                 {card.year}
@@ -88,7 +88,7 @@ export default function WhyNow() {
                   {card.title}
                 </h4>
               )}
-              <p className="text-[0.86rem] text-[var(--text-muted)] leading-[1.55]">{card.text}</p>
+              <p className="text-[0.92rem] text-[var(--text-muted)] leading-[1.7]">{card.text}</p>
             </motion.div>
           ))}
         </div>

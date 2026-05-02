@@ -38,7 +38,7 @@ export default function GamingVertical() {
         <div className="grid lg:grid-cols-12 gap-10 mb-20 lg:mb-28">
           <div className="lg:col-span-7">
             <motion.span
-              className="block mb-7 text-[0.6875rem] font-medium tracking-[0.22em] uppercase text-[var(--accent)] inline-flex items-center gap-2.5"
+              className="block mb-10 text-[0.6875rem] font-medium tracking-[0.22em] uppercase text-[var(--accent)] inline-flex items-center gap-2.5"
               variants={fadeUp}
               initial="hidden"
               whileInView="visible"
@@ -74,7 +74,7 @@ export default function GamingVertical() {
             viewport={{ once: true, margin: "-80px" }}
             transition={{ delay: 0.2 }}
           >
-            <p className="text-white/65 text-lg leading-[1.55] font-light">
+            <p className="text-white/65 text-xl leading-[1.75] font-light">
               {t("lead")}
             </p>
           </motion.div>
@@ -93,7 +93,7 @@ export default function GamingVertical() {
               {operators.map((op, i) => (
                 <motion.div
                   key={op.id}
-                  className="group relative px-5 py-4 rounded-xl border border-white/8 bg-white/[0.02] hover:bg-white/[0.04] hover:border-white/15 transition-all duration-300 flex items-center gap-4"
+                  className="group relative px-6 py-5 rounded-xl border border-white/8 bg-white/[0.02] hover:bg-white/[0.04] hover:border-white/15 transition-all duration-300 flex items-center gap-4"
                   variants={fadeUp}
                   initial="hidden"
                   whileInView="visible"
@@ -143,7 +143,7 @@ export default function GamingVertical() {
               {mechanisms.map((m, i) => (
                 <motion.div
                   key={m.id}
-                  className="group p-6 lg:p-7 rounded-xl border border-white/8 bg-white/[0.02] hover:bg-white/[0.04] hover:border-[var(--verification-lime)]/30 transition-all duration-400"
+                  className="group p-7 lg:p-8 rounded-xl border border-white/8 bg-white/[0.02] hover:bg-white/[0.04] hover:border-[var(--verification-lime)]/30 transition-all duration-400"
                   variants={fadeUp}
                   initial="hidden"
                   whileInView="visible"
@@ -164,7 +164,7 @@ export default function GamingVertical() {
                       >
                         {m.title}
                       </h4>
-                      <p className="text-[0.92rem] text-white/55 leading-[1.55]">{m.desc}</p>
+                      <p className="text-[0.95rem] text-white/55 leading-[1.7]">{m.desc}</p>
                     </div>
                   </div>
                 </motion.div>
